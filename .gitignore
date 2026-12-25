@@ -1,5 +1,3 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
-
 # ============================================
 # COMPILED OUTPUT & BUILD FILES
 # ============================================
@@ -81,12 +79,14 @@ pnpm-lock.yaml
 # TEST & COVERAGE
 # ============================================
 /coverage
+coverage/
 testem.log
 .nyc_output/
 
 # ============================================
 # MISC DIRECTORIES
 # ============================================
+text-file/
 .sass-cache/
 /connect.lock
 /libpeerconnection.log
