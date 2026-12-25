@@ -30,7 +30,7 @@ There is no `ng restart` command.
 1. Press `Ctrl + C` in the terminal to stop the server.
 2. Run `ng serve` again.
 
-Changes in `.ts`, `.html` and `.css` files reload automatically. Restart after you change `angular.json` or `tsconfig.json`, or install a package.
+**Note:** Changes in `.ts`, `.html` and `.css` files reload automatically. Restart after you change `angular.json` or `tsconfig.json`, or install a package.
 
 ## 4. Get an existing project running
 
